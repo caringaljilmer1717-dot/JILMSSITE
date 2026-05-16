@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>EXPLORE MORE | Ultimate 3D Anime Universe</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+
+  <!-- THREE -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- GLTF -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128/examples/js/loaders/GLTFLoader.js"></script>
+
+</head>
+
+<body>
+
+<!-- MOUSE PARALLAX -->
+<div class="parallax"></div>
+
+<!-- FPS UI -->
+<div class="fps-ui">
+
+  <div class="scanner"></div>
+
+  <div class="hud top-left">
+    SYSTEM ONLINE
+  </div>
+
+  <div class="hud top-right">
+    EXPLORE MORE v3.0
+  </div>
+
+  <div class="crosshair"></div>
+
+</div>
+
+<!-- AI ASSISTANT -->
+<div id="ai-assistant">
+
+  <div class="ai-header">
+    AI ASSISTANT
+  </div>
+
+  <div class="ai-messages" id="messages"></div>
+
+  <div class="ai-input">
+    <input type="text" id="userInput" placeholder="Ask something...">
+    <button onclick="sendMessage()">SEND</button>
+  </div>
+
+</div>
+
+<!-- AUDIO VISUALIZER -->
+<div id="visualizer"></div>
+
+<audio id="music" controls autoplay loop>
+  <source src="assets/music.mp3" type="audio/mp3">
+</audio>
+
+<!-- THREE CANVAS -->
+<canvas id="bg"></canvas>
+
+<!-- HERO -->
+<section class="hero">
+
+  <div class="hero-content">
+
+    <h1>
+      EXPLORE<br>
+      MORE
+    </h1>
+
+    <p>
+      Anime • Cyberpunk • 3D Universe
+    </p>
+
+    <button class="enter-btn">
+      ENTER DIMENSION
+    </button>
+
+  </div>
+
+</section>
+
+<!-- FLOATING HOLOGRAMS -->
+<img src="assets/hologram.png" class="hologram holo1">
+<img src="assets/hologram.png" class="hologram holo2">
+
+<!-- PLANETS -->
+<div class="planet planet1"></div>
+<div class="planet planet2"></div>
+
+<!-- VIDEO -->
+<section class="video-section">
+
+  <video autoplay muted loop>
+    <source src="assets/intro.mp4" type="video/mp4">
+  </video>
+
+</section>
+
+<!-- PROJECTS -->
+<section class="projects">
+
+  <div class="card">
+    <h2>ANIME AI SYSTEM</h2>
+  </div>
+
+  <div class="card">
+    <h2>SPACE ENGINE</h2>
+  </div>
+
+  <div class="card">
+    <h2>CYBER DASHBOARD</h2>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+<script src="ai.js"></script>
+<script src="visualizer.js"></script>
+
+</body>
+</html>
